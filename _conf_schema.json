@@ -1,0 +1,14 @@
+{
+  "listen": {
+    "description": "通知接口监听地址",
+    "type": "string",
+    "hint": "AstrBot 用 bridge 网络（常见 compose 部署）时必须改成 0.0.0.0:18089，并在 compose 里把 18089 只映射到 NAS 局域网 IP；只有 AstrBot 本身是 host 网络时才保持 127.0.0.1:18089。不要把 18089 暴露公网",
+    "default": "127.0.0.1:18089"
+  },
+  "token": {
+    "description": "Webhook 鉴权 token",
+    "type": "string",
+    "hint": "与访客簿的 NOTIFY_TOKEN 填同一个随机串；留空则不鉴权（仅限本机回环时）",
+    "default": ""
+  }
+}

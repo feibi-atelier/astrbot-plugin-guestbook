@@ -1,0 +1,6 @@
+name: astrbot_plugin_guestbook
+display_name: 访客簿通知
+desc: 接收访客簿 NasGuestbook 的 Webhook 通知（管理端口被公网访问、新国家访客、每日上传超阈值），转发到绑定的 QQ 会话
+version: 0.1.0
+author: feibi-atelier
+repo: https://github.com/feibi-atelier/astrbot-plugin-guestbook
